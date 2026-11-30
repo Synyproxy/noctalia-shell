@@ -132,6 +132,7 @@ void Application::reloadPluginPanels() {
                 .persistent = resolved.entry->panelPersistent,
                 .captureKeys = resolved.entry->panelCaptureKeys,
                 .effect = resolved.entry->panelEffect,
+                .pluginApiVersion = resolved.manifest->pluginApiVersion,
                 .shellConfig = shellConfig,
             }
         )
